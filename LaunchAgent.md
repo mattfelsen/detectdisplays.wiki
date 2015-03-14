@@ -1,6 +1,3 @@
-# LaunchAgent
-## Running detectdisplays as a LaunchAgent 
-
 ### Introduction
 You can use a LaunchAgent to run `detectdisplays` at login. This is useful if, for instance, your Mac is behind a KVM and you switch to one before logging in.
 
